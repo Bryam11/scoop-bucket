@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Bryam11/bancodelausto-ai-stack/releases/download/v0.1.0/austro-ai_0.1.0_windows_amd64.zip",
+            "bin": [
+                "austro-ai.exe"
+            ],
+            "hash": "3436cf9e40723d548f3363de2564caa4de1217bae7a0d20c351ed0f0be6a6d57"
+        },
+        "arm64": {
+            "url": "https://github.com/Bryam11/bancodelausto-ai-stack/releases/download/v0.1.0/austro-ai_0.1.0_windows_arm64.zip",
+            "bin": [
+                "austro-ai.exe"
+            ],
+            "hash": "a92a8a7b85d25a9774ae70f7ba6435c96968d179673324dd9a8b58e998a4078b"
+        }
+    },
+    "homepage": "https://github.com/Bryam11/bancodelausto-ai-stack",
+    "license": "MIT",
+    "description": "Austro AI Stack — Configurador del ecosistema AI para Banco del Austro."
+}
